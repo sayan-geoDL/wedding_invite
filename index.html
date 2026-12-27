@@ -129,7 +129,6 @@ button,.btn{font:600 .95rem Mukta,sans-serif;border:1px solid var(--gold);border
   </section>
 </main>
 <button class="float" id="lang"></button>
-<button class="float" id="song" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span data-t="song"></span></button>
 
 <script>
 /* ===== EDIT EVERYTHING HERE ===== */
@@ -222,22 +221,29 @@ $("#prev").onclick=()=>go(n-1);$("#next").onclick=()=>go(n+1);
 $("#slider").onpointerdown=e=>sx=e.clientX;
 $("#slider").onpointerup=e=>{const d=e.clientX-sx;if(Math.abs(d)>40)go(n-Math.sign(d))};
 
-/* Song: MP3 if given, otherwise a soft synth melody */
-let audio,ac,timer,on=false,k=0;
+/* Song: starts on the guest's first tap or click */
+let audio,ac,timer,started=false,useSynth=!CONFIG.song,k=0;
 function synth(){
-  ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
   const notes=[261.6,293.7,329.6,370,392,440,493.9,523.3],tune=[0,2,4,5,4,2,3,2,1,0,2,4,6,7,6,4];
   const pluck=(f,v,len)=>{const o=ac.createOscillator(),a=ac.createGain(),t=ac.currentTime;o.type="triangle";o.frequency.value=f;a.gain.setValueAtTime(v,t);a.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(a).connect(ac.destination);o.start(t);o.stop(t+len)};
-  const step=()=>{if(k%4===0)pluck(130.8,.08,2.5);pluck(notes[tune[k++%tune.length]],.12,1.4)};
+  const step=()=>{if(document.hidden)return;if(k%4===0)pluck(130.8,.08,2.5);pluck(notes[tune[k++%tune.length]],.12,1.4)};
   step();timer=setInterval(step,520);
 }
-function stop(){clearInterval(timer);if(audio)audio.pause()}
-$("#song").onclick=()=>{
-  on=!on;$("#song").classList.toggle("playing",on);$("#song").setAttribute("aria-pressed",on);
-  if(!on)return stop();
-  if(!CONFIG.song)return synth();
-  audio=audio||new Audio(CONFIG.song);audio.loop=true;audio.play().catch(()=>{if(on){clearInterval(timer);synth()}});
-};
+function startSong(){
+  if(started)return;
+  started=true;
+  ac=new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+  if(useSynth)return synth();
+  audio=new Audio(CONFIG.song);audio.loop=true;
+  audio.play().catch(()=>{useSynth=true;synth()});
+}
+["pointerup","click"].forEach(type=>document.addEventListener(type,startSong,true));
+
+/* Pause the MP3 when the guest leaves the page */
+document.addEventListener("visibilitychange",()=>{
+  if(!audio||useSynth)return;
+  if(document.hidden)audio.pause();else audio.play().catch(()=>{});
+});
 
 /* Calendar file */
 const downloads=window.claude?.use?window.claude.use("downloads"):null;
