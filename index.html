@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pallavi & Sayan — Save the Date</title>
+<meta name="claude:search" content="Wedding invitation for Pallavi Giri and Sayan Jana. Guests unroll a golden scroll, see the date and countdown, browse the festivities and get directions. Maroon, blush and gold, in English and Hindi.">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--rose:#7A2E3A;--ivory:#FBF3F0;--gold:#D4AF6A;--ink:#3d2327;--deep:#4f1b25;--card:#fffaf7;--serif:'Rozha One',Georgia,serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--deep);color:var(--ink);font:400 16px/1.6 Mukta,system-ui,sans-serif}
+main{max-width:430px;margin:auto;background:radial-gradient(circle at 50% 0,#fff,var(--ivory) 45%);overflow:hidden;position:relative;padding-bottom:90px}
+section{padding:44px 24px;text-align:center;position:relative}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--rose);line-height:1.25}
+h1{font-size:2.7rem}h2{font-size:1.9rem;margin-bottom:18px}h3{font-size:1.45rem}
+.rule{width:120px;height:9px;margin:0 auto;border-block:1px solid var(--gold)}
+button,.btn{font:600 .95rem Mukta,sans-serif;border:1px solid var(--gold);border-radius:30px;padding:9px 18px;background:var(--rose);color:#fff5e8;cursor:pointer;text-decoration:none;display:inline-block}
+.alt{background:transparent;color:var(--rose)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+#garland{display:flex;justify-content:space-between;height:130px;padding:0 4px;pointer-events:none}
+.str{display:flex;flex-direction:column;align-items:center;transform-origin:top;animation:sway 4s ease-in-out infinite alternate}
+.str i{width:13px;height:13px;border-radius:50%;margin-top:-2px;background:radial-gradient(circle,#ffd04a,#e8780c 70%,#b95305)}
+.str b{width:8px;height:14px;background:var(--rose);border-radius:0 0 8px 8px}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.flor{position:absolute;width:130px;pointer-events:none;opacity:.85}
+.petal{position:fixed;top:-20px;width:11px;height:14px;border-radius:80% 0 80% 50%;background:#d97a8b;opacity:.6;pointer-events:none;z-index:4;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(500deg)}}
+#emblem{width:170px;height:170px;margin:0 auto 18px;position:relative;border-radius:50%;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px}
+#emblem svg{width:100%;height:100%}
+#emblem canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;touch-action:none;cursor:pointer;transition:opacity .8s}
+.date{font-family:var(--serif);font-size:1.4rem;margin:16px 0 2px}
+#count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0}
+#count div{border:1px solid var(--gold);border-radius:40px 40px 8px 8px;padding:12px 0 6px;background:var(--card)}
+#count b{display:block;font:400 1.8rem var(--serif);color:var(--rose);font-variant-numeric:tabular-nums}
+.family{background:var(--rose);color:#fbeae4}.family h1,.family h2{color:#f1d59c}
+.deck{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 9% 14px;margin:0 -24px;cursor:grab;scrollbar-width:none}
+.deck article{flex:0 0 86%;scroll-snap-align:center;background:var(--card);border:1px solid var(--gold);border-radius:150px 150px 14px 14px;padding:38px 18px 24px;box-shadow:inset 0 0 0 5px var(--card),inset 0 0 0 6px var(--gold)}
+.fit{margin-top:12px;font-weight:600}.fit i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:7px;vertical-align:-2px}
+.row{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:12px}
+#slider{overflow:hidden;border:6px solid var(--card);outline:1px solid var(--gold);border-radius:170px 170px 10px 10px;touch-action:pan-y}
+#track{display:flex;transition:transform .5s}
+.slide{flex:0 0 100%;aspect-ratio:4/5;display:grid;place-items:center;background:linear-gradient(160deg,#f3d5d3,#e9c58f);color:var(--rose);font:1.6rem var(--serif)}
+.slide img{width:100%;height:100%;object-fit:cover}
+.dots button{width:11px;height:11px;padding:0;background:transparent}.dots button[aria-current=true]{background:var(--rose)}
+.map{border:1px solid var(--gold);border-radius:14px;background:var(--card);padding:10px 14px 18px}.map svg{width:100%}
+.float{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:0 4px 14px #0005}
+#lang{left:max(12px,calc(50% - 203px))}#song{right:max(12px,calc(50% - 203px))}
+.eq{display:inline-flex;gap:2px;height:13px;align-items:flex-end;margin-right:8px}
+.eq i{width:3px;height:4px;background:var(--gold)}
+.playing .eq i{animation:eq .7s ease-in-out infinite alternate}.playing .eq i:nth-child(2){animation-delay:.25s}.playing .eq i:nth-child(3){animation-delay:.45s}
+@keyframes eq{to{height:13px}}
+#cover{position:fixed;inset:0;max-width:430px;margin:auto;z-index:20;transition:transform 1.2s cubic-bezier(.7,0,.25,1),visibility 1.2s;background:repeating-linear-gradient(90deg,#fbf3f0 0 38px,#f8ebe7 38px 40px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+#cover.open{transform:translateY(-115%);visibility:hidden}
+#pull{width:100%;background:none;border:0;padding:0;margin-top:36px;touch-action:none;cursor:grab;color:var(--rose)}
+.rod{display:block;height:22px;border-radius:12px;margin:0 8px;background:linear-gradient(#8c6a2c,#fbe7ae 35%,#d4af6a 60%,#7d5c22)}
+.tassel{display:block;width:2px;height:56px;background:var(--gold);margin:auto;position:relative}
+.tassel:after{content:"";position:absolute;top:100%;left:-13px;width:28px;height:44px;background:repeating-linear-gradient(90deg,var(--rose) 0 3px,#a3475a 3px 5px);border-radius:14px 14px 3px 3px;border-top:10px solid var(--gold)}
+#pull span.t{display:block;margin-top:66px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+</style>
+</head>
+<body>
+<div id="cover">
+  <h1 data-names></h1>
+  <p data-t="invite"></p>
+  <button id="pull"><span class="rod"></span><span class="tassel"></span><span class="t" data-t="pull"></span></button>
+</div>
+
+<main>
+  <div id="garland" aria-hidden="true"></div>
+  <section id="hero">
+    <div id="emblem">
+      <svg viewBox="0 0 120 120" role="img" aria-label="Ganesha" fill="none" stroke="#a77d2e" stroke-width="2.5" stroke-linecap="round">
+        <path d="M45 31l5-13 10 8 10-8 5 13zM60 15v-4"/>
+        <path d="M45 36c8-6 22-6 30 0M45 36c-26-12-34 30-4 34M75 36c26-12 34 30 4 34M45 36c-6 14-4 30 7 37M75 36c6 14 3 27-6 35"/>
+        <path d="M54 62c0 20-4 30 8 36s22-8 12-13c-6-2-8 5-3 6M68 62c-1 14-6 22 0 26M51 73l-10 9M50 52h6M65 52h6"/>
+        <path d="M60 38v10M55 39v6M65 39v6" stroke="#7A2E3A"/>
+      </svg>
+      <canvas width="340" height="340" tabindex="0" role="button" aria-label="Reveal emblem"></canvas>
+    </div>
+    <p data-t="ganesh"></p>
+    <h1 data-t="save"></h1>
+    <p class="date" data-date></p>
+    <p data-t="pheras"></p>
+    <p data-t="venue"></p>
+    <div id="count" role="timer"></div>
+    <button id="ics" data-t="cal"></button>
+    <p style="margin-top:10px"><a class="btn alt" id="gcal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pallavi+%26+Sayan+Wedding&amp;dates=20270212T123000Z/20270212T153000Z&amp;location=Ashirwad+Lawn%2C+Machodari%2C+Varanasi+221001">Google Calendar</a></p>
+    <p id="icsMsg" role="status"></p>
+  </section>
+
+  <section class="family">
+    <h2 data-t="couple"></h2>
+    <h1 data-t="bride"></h1><p data-t="brideP"></p>
+    <h2 style="margin:12px">&amp;</h2>
+    <h1 data-t="groom"></h1><p data-t="groomP"></p>
+    <div class="rule" style="margin:24px auto"></div>
+    <p data-t="bless"></p>
+  </section>
+
+  <section>
+    <h2 data-t="fest"></h2>
+    <div class="deck" id="deck" tabindex="0"></div>
+    <p data-t="swipe"></p>
+  </section>
+
+  <section>
+    <h2 data-t="story"></h2>
+    <div id="slider"><div id="track"></div></div>
+    <div class="row"><button class="alt" id="prev" aria-label="Previous photo">‹</button><span class="row dots" id="dots" style="margin:0"></span><button class="alt" id="next" aria-label="Next photo">›</button></div>
+    <p data-t="caption" style="margin-top:12px"></p>
+  </section>
+
+  <section>
+    <h2 data-t="where"></h2>
+    <div class="map">
+      <svg viewBox="0 0 320 180" role="img" aria-label="Illustrated route to Ashirwad Lawn, not to scale">
+        <path d="M-10 150Q90 110 180 160T330 130" fill="none" stroke="#b9d3da" stroke-width="18"/>
+        <path d="M0 60H320M90 0V180M230 0V180" stroke="#eadbd2" stroke-width="7"/>
+        <path d="M40 130V60H180V45H255" fill="none" stroke="#7A2E3A" stroke-width="3" stroke-dasharray="7 6"/>
+        <circle cx="40" cy="130" r="8" fill="#D4AF6A"/>
+        <path d="M255 48c-24-26-12-42 0-42s24 16 0 42z" fill="#7A2E3A"/><circle cx="255" cy="21" r="6" fill="#fff"/>
+        <g font-size="12" fill="#3d2327" text-anchor="middle"><text x="56" y="152" data-t="origin"></text><text x="250" y="68" data-t="lawn"></text></g>
+      </svg>
+      <p id="addr"></p>
+      <div class="row"><a class="btn" id="dir" target="_blank" rel="noopener" data-t="dir"></a><button class="alt" id="copy" data-t="copy"></button></div>
+    </div>
+  </section>
+</main>
+<button class="float" id="lang"></button>
+<button class="float" id="song" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span data-t="song"></span></button>
+
+<script>
+/* ===== EDIT EVERYTHING HERE ===== */
+const CONFIG = {
+  wedding: "2027-02-12T18:00:00+05:30",
+  address: "82CG+WGG Ashirwad Lawn, Machodari, Ghasi Tola, Varanasi, Uttar Pradesh 221001",
+  song: "",                 // e.g. "our-song.mp3" or a data: URI. Empty = built-in melody
+  photos: ["photo1.jpg", "photo2.jpg", "photo3.jpg"],
+  // Add an event by copying one block
+  events: [
+    { at:"2027-02-12T10:00:00+05:30", color:"#e9b10e",
+      en:{name:"Haldi", place:"Courtyard, Ashirwad Lawn", outfit:"Yellow traditional outfits"},
+      hi:{name:"हल्दी", place:"आँगन, आशीर्वाद लॉन", outfit:"पीले पारंपरिक परिधान"} },
+    { at:"2027-02-12T17:00:00+05:30", color:"#3f7d4a",
+      en:{name:"Mehendi", place:"Royal Lawn, Corinthians Resort", outfit:"Floral & ethnic, green"},
+      hi:{name:"मेहँदी", place:"रॉयल लॉन, कोरिंथियंस रिज़ॉर्ट", outfit:"फूलों वाले पारंपरिक, हरे परिधान"} }
+  ],
+  text: {
+    en:{names:"Pallavi & Sayan",invite:"request the joy of your company",pull:"Pull the tassel down, or tap, to open",ganesh:"Shri Ganeshaya Namah",save:"Save the Date",pheras:"Pheras at 06:00 PM",venue:"Ashirvad Lawn, Mukimganj, Varanasi",cal:"Add to calendar",couple:"The couple",bride:"Pallavi Giri",brideP:"Daughter of Mrs. Savita Goswami",groom:"Sayan Jana",groomP:"Son of Mr. Tirthankar Jana & Mrs. Sumana Jana",bless:"With the blessings of our elders, we begin our life together. Your presence and good wishes will make our joy complete.",fest:"Wedding festivities",swipe:"Swipe or drag to see each ceremony",wear:"Outfit",story:"Our story",caption:"A friendship that turned into forever.",soon:"Photo coming soon",where:"Location",origin:"Varanasi Cantt",lawn:"Ashirwad Lawn",dir:"Get directions",copy:"Copy address",copied:"Address copied",nocopy:"Press and hold the address to copy",song:"Our Song",saved:"Calendar file saved",nosave:"Calendar file was not saved. Tap to try again.",d:"days",h:"hrs",m:"min",s:"sec",other:"हिन्दी"},
+    hi:{names:"पल्लवी और सायन",invite:"आपकी उपस्थिति के अभिलाषी हैं",pull:"खोलने के लिए फुँदना नीचे खींचें या छुएँ",ganesh:"श्री गणेशाय नमः",save:"तारीख याद रखें",pheras:"फेरे शाम 06:00 बजे",venue:"आशीर्वाद लॉन, मुकीमगंज, वाराणसी",cal:"कैलेंडर में जोड़ें",couple:"वर-वधू",bride:"पल्लवी गिरि",brideP:"सुपुत्री श्रीमती सविता गोस्वामी",groom:"सायन जाना",groomP:"सुपुत्र श्री तीर्थंकर जाना एवं श्रीमती सुमना जाना",bless:"बड़ों के आशीर्वाद से हम अपना नया जीवन आरंभ कर रहे हैं। आपकी उपस्थिति और शुभकामनाएँ हमारी खुशी को पूर्ण करेंगी।",fest:"विवाह उत्सव",swipe:"हर रस्म देखने के लिए सरकाएँ",wear:"परिधान",story:"हमारी कहानी",caption:"एक दोस्ती जो सदा के लिए बन गई।",soon:"तस्वीर जल्द आएगी",where:"स्थान",origin:"वाराणसी कैंट",lawn:"आशीर्वाद लॉन",dir:"रास्ता देखें",copy:"पता कॉपी करें",copied:"पता कॉपी हो गया",nocopy:"कॉपी करने के लिए पते को दबाकर रखें",song:"हमारा गीत",saved:"कैलेंडर फ़ाइल सहेजी गई",nosave:"फ़ाइल सहेजी नहीं गई। दोबारा छुएँ।",d:"दिन",h:"घंटे",m:"मिनट",s:"सेकंड",other:"English"}
+  }
+};
+
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+let lang="en";
+const T=()=>CONFIG.text[lang];
+const day=(d,o)=>new Intl.DateTimeFormat(lang+"-IN",{timeZone:"Asia/Kolkata",...o}).format(new Date(d));
+const full={weekday:"long",day:"numeric",month:"long",year:"numeric"};
+
+function render(){
+  const t=T(); document.documentElement.lang=lang;
+  $$("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  $("[data-names]").textContent=t.names;
+  $("[data-date]").textContent=day(CONFIG.wedding,full);
+  $("#lang").textContent=t.other; $("#addr").textContent=CONFIG.address;
+  $("#deck").innerHTML=CONFIG.events.map(e=>{const v=e[lang];return `<article><h3>${v.name}</h3><p>${day(e.at,full)}<br>${day(e.at,{hour:"numeric",minute:"2-digit",hour12:true})}</p><p>${v.place}</p><p class="fit"><i style="background:${e.color}"></i>${t.wear}: ${v.outfit}</p></article>`}).join("");
+  $$(".slide span").forEach(e=>e.textContent=t.soon);
+  tick();
+}
+function tick(){
+  let s=Math.max(0,Math.floor((new Date(CONFIG.wedding)-Date.now())/1000));
+  $("#count").innerHTML=[["d",86400],["h",3600],["m",60],["s",1]].map(([k,n])=>{const v=Math.floor(s/n);s%=n;return `<div><b>${String(v).padStart(2,"0")}</b>${T()[k]}</div>`}).join("");
+}
+$("#lang").onclick=()=>{lang=lang==="en"?"hi":"en";render()};
+
+/* Scroll opening */
+const cover=$("#cover"),pull=$("#pull"),main=$("main");
+main.inert=true;
+function open(){cover.classList.add("open");main.inert=false;scrollTo(0,0)}
+let y0=null;
+pull.onpointerdown=e=>{y0=e.clientY;pull.setPointerCapture(e.pointerId)};
+pull.onpointermove=e=>{if(y0!==null)pull.style.transform=`translateY(${Math.max(0,Math.min(120,e.clientY-y0))}px)`};
+pull.onpointerup=pull.onpointercancel=e=>{const d=e.clientY-y0;y0=null;pull.style.transform="";if(d>60)open()};
+pull.onclick=open;
+
+/* Scratch / tap reveal */
+const cv=$("canvas"),cx=cv.getContext("2d");
+const g=cx.createLinearGradient(0,0,340,340);
+[[0,"#9b7430"],[.45,"#f8e3a6"],[.6,"#d4af6a"],[1,"#9b7430"]].forEach(a=>g.addColorStop(...a));
+cx.fillStyle=g;cx.fillRect(0,0,340,340);
+cx.fillStyle="#4f1b25";cx.font="34px serif";cx.textAlign="center";cx.fillText("✦ श्री ✦",170,182);
+const reveal=()=>{cv.style.opacity=0;cv.style.pointerEvents="none"};
+let moves=0;
+cv.onpointermove=e=>{if(!e.buttons)return;const r=cv.getBoundingClientRect();cx.globalCompositeOperation="destination-out";cx.beginPath();cx.arc((e.clientX-r.left)*340/r.width,(e.clientY-r.top)*340/r.height,34,0,7);cx.fill();if(++moves>25)reveal()};
+cv.onclick=reveal;cv.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();reveal()}};
+
+/* Garland, florals, petals */
+$("#garland").innerHTML=Array.from({length:13},(_,i)=>`<span class="str" style="animation-delay:-${i*.6}s">${"<i></i>".repeat([8,5,3,4][Math.min(i,12-i)%4])}<b></b></span>`).join("");
+const bloom=(x,y,r,c)=>[0,1,2,3,4,5].map(i=>`<circle cx="${x+Math.cos(i)*r*.7}" cy="${y+Math.sin(i)*r*.7}" r="${r*.65}" fill="${c}" opacity=".75"/>`).join("")+`<circle cx="${x}" cy="${y}" r="${r*.45}" fill="#D4AF6A"/>`;
+$$("section:not(.family)").forEach((s,i)=>s.insertAdjacentHTML("afterbegin",`<svg class="flor" viewBox="0 0 130 100" aria-hidden="true" style="top:-18px;${i%2?"right:-30px;transform:scaleX(-1)":"left:-30px"}"><path d="M20 30q50 0 90-20M25 35q5 35 30 55" stroke="#7d8f62" stroke-width="5" fill="none"/>${bloom(34,30,18,"#c4576b")+bloom(68,20,10,"#e9a3ad")+bloom(34,62,9,"#e9a3ad")}</svg>`));
+for(let i=0;i<14;i++){const p=document.createElement("i");p.className="petal";p.style.cssText=`left:${Math.random()*100}%;animation-duration:${8+Math.random()*8}s;animation-delay:-${Math.random()*14}s`;main.append(p)}
+
+/* Drag deck with a mouse (touch swipes natively) */
+const deck=$("#deck");let dx=null;
+deck.onpointerdown=e=>{if(e.pointerType==="mouse"){dx=e.clientX+deck.scrollLeft;deck.style.scrollSnapType="none";deck.setPointerCapture(e.pointerId)}};
+deck.onpointermove=e=>{if(dx!==null)deck.scrollLeft=dx-e.clientX};
+deck.onpointerup=deck.onpointercancel=()=>{dx=null;deck.style.scrollSnapType=""};
+
+/* Photos */
+let n=0,sx=0;
+CONFIG.photos.forEach((src,i)=>{
+  const d=document.createElement("div");d.className="slide";
+  const img=new Image();img.alt="Pallavi and Sayan, photo "+(i+1);
+  img.onerror=()=>{d.innerHTML="<span></span>";d.firstChild.textContent=T().soon};
+  img.src=src;d.append(img);$("#track").append(d);
+  const b=document.createElement("button");b.setAttribute("aria-label","Photo "+(i+1));b.onclick=()=>go(i);$("#dots").append(b);
+});
+function go(i){const L=CONFIG.photos.length;n=(i+L)%L;$("#track").style.transform=`translateX(-${n*100}%)`;[...$("#dots").children].forEach((b,j)=>b.setAttribute("aria-current",j===n))}
+$("#prev").onclick=()=>go(n-1);$("#next").onclick=()=>go(n+1);
+$("#slider").onpointerdown=e=>sx=e.clientX;
+$("#slider").onpointerup=e=>{const d=e.clientX-sx;if(Math.abs(d)>40)go(n-Math.sign(d))};
+
+/* Song: MP3 if given, otherwise a soft synth melody */
+let audio,ac,timer,on=false,k=0;
+function synth(){
+  ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+  const notes=[261.6,293.7,329.6,370,392,440,493.9,523.3],tune=[0,2,4,5,4,2,3,2,1,0,2,4,6,7,6,4];
+  const pluck=(f,v,len)=>{const o=ac.createOscillator(),a=ac.createGain(),t=ac.currentTime;o.type="triangle";o.frequency.value=f;a.gain.setValueAtTime(v,t);a.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(a).connect(ac.destination);o.start(t);o.stop(t+len)};
+  const step=()=>{if(k%4===0)pluck(130.8,.08,2.5);pluck(notes[tune[k++%tune.length]],.12,1.4)};
+  step();timer=setInterval(step,520);
+}
+function stop(){clearInterval(timer);if(audio)audio.pause()}
+$("#song").onclick=()=>{
+  on=!on;$("#song").classList.toggle("playing",on);$("#song").setAttribute("aria-pressed",on);
+  if(!on)return stop();
+  if(!CONFIG.song)return synth();
+  audio=audio||new Audio(CONFIG.song);audio.loop=true;audio.play().catch(()=>{if(on){clearInterval(timer);synth()}});
+};
+
+/* Calendar file */
+const downloads=window.claude?.use?window.claude.use("downloads"):null;
+if(downloads)downloads.then(d=>{if(!d)$("#ics").hidden=true});
+$("#ics").onclick=async()=>{
+  const z=d=>new Date(d).toISOString().replace(/[-:]|\.\d{3}/g,""),esc=s=>s.replace(/[\\;,]/g,"\\$&");
+  const start=new Date(CONFIG.wedding);
+  const data=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Pallavi Sayan//Invite//EN","BEGIN:VEVENT","UID:pallavi-sayan-20270212@invite","DTSTAMP:"+z(Date.now()),"DTSTART:"+z(start),"DTEND:"+z(+start+3*36e5),"SUMMARY:Pallavi & Sayan Wedding (Pheras)","LOCATION:"+esc(CONFIG.address),"END:VEVENT","END:VCALENDAR",""].join("\r\n");
+  const filename="pallavi-sayan-wedding.ics";
+  try{
+    const d=await downloads;
+    if(d)await d.save({filename,data});
+    else{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"text/calendar"}));a.download=filename;a.click()}
+    $("#icsMsg").textContent=d?T().saved:"";
+  }catch(e){$("#icsMsg").textContent=T().nosave}
+};
+
+/* Location */
+$("#dir").href="https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(CONFIG.address);
+$("#copy").onclick=async()=>{
+  let ok=true;
+  try{await navigator.clipboard.writeText(CONFIG.address)}
+  catch(e){const r=document.createRange();r.selectNodeContents($("#addr"));getSelection().removeAllRanges();getSelection().addRange(r);ok=document.execCommand("copy")}
+  $("#copy").textContent=ok?T().copied:T().nocopy;
+  setTimeout(()=>$("#copy").textContent=T().copy,2500);
+};
+
+render();go(0);setInterval(tick,1000);
+</script>
+</body>
+</html>
